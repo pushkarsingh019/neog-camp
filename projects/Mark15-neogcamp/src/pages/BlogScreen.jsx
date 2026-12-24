@@ -3,7 +3,7 @@ import blogSchema from "../data/blog";
 import BlogCard from "../components/BlogCard";
 
 // importing animation library
-import FadeIn from "react-fade-in";
+import FadeIn from "../FadeIn";
 
 function BlogHeroSection() {
   return (

@@ -4,7 +4,7 @@ import Footer from "../components/Footer";
 import { Back } from "./CrushPost";
 
 // importing animation library
-import FadeIn from "react-fade-in";
+import FadeIn from "../FadeIn";
 
 function PostHero() {
   return (

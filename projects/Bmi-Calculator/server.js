@@ -1,3 +1,4 @@
+const requestLimit = require("./request-limit.cjs");
 // Server side Javascript
 
 const express = require("express");
@@ -5,6 +6,7 @@ const bodyParser = require("body-parser");
 const { urlencoded } = require("body-parser");
 
 const app = express();
+app.use(requestLimit);
 const port = 3000;
 
 app.use(urlencoded({extended: true}));

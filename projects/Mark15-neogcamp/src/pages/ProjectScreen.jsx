@@ -4,7 +4,7 @@ import ProjectCard from "../components/ProjectCard";
 import Footer from "../components/Footer";
 
 // importing animation library
-import FadeIn from "react-fade-in";
+import FadeIn from "../FadeIn";
 
 const projectData = projectSchema.reverse();
 

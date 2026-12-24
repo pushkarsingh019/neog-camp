@@ -8,7 +8,7 @@ import blog from "../assets/blog.png";
 import youtubeLogo from "../assets/youtube.png";
 
 // importing animation library
-import FadeIn from "react-fade-in";
+import FadeIn from "../FadeIn";
 
 function HeroSection() {
   return (

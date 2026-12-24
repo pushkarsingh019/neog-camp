@@ -4,7 +4,7 @@ import blogSchema from "../data/blog";
 import Footer from "../components/Footer";
 
 // importing animation library
-import FadeIn from "react-fade-in";
+import FadeIn from "../FadeIn";
 
 export function Back() {
   const navigate = useNavigate();

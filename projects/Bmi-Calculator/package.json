@@ -19,6 +19,6 @@
   "homepage": "https://github.com/pushkarsingh019/Bmi-Calculator#readme",
   "dependencies": {
     "body-parser": "^1.19.1",
-    "express": "^4.17.2"
+    "express": "^4.22.3"
   }
 }
